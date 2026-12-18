@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Survivant" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#8f996e" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#d9cba0" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#d9cba0" opacity=".12"/>
+    <path d="M105 97.7 105.9 100.1 108.3 101 105.9 101.9 105 104.3 104.1 101.9 101.7 101 104.1 100.1Z" fill="#fce7bc" /><rect x="44" y="108" width="2" height="2" fill="#e9e1d5" /><rect x="41" y="67" width="2" height="2" fill="#e9e1d5" /><rect x="96" y="67" width="2" height="2" fill="#e9e1d5" /><rect x="209" y="87" width="2" height="2" fill="#e9e1d5" /><path d="M117 48.7 117.9 51.1 120.3 52 117.9 52.9 117 55.3 116.1 52.9 113.7 52 116.1 51.1Z" fill="#fce7bc" /><rect x="83" y="55" width="2" height="2" fill="#e9e1d5" /><rect x="107" y="77" width="2" height="2" fill="#e9e1d5" /><rect x="189" y="43" width="2" height="2" fill="#e9e1d5" /><rect x="66" y="112" width="2" height="2" fill="#e9e1d5" /><path d="M264 98.7 264.9 101.1 267.3 102 264.9 102.9 264 105.3 263.1 102.9 260.7 102 263.1 101.1Z" fill="#fce7bc" /><rect x="257" y="52" width="2" height="2" fill="#e9e1d5" /><rect x="45" y="47" width="2" height="2" fill="#e9e1d5" /><rect x="154" y="110" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M129 137H191V247H129Z" fill="#bd9a66" /><rect x="139" y="148" width="42" height="70" fill="#f8d49a" /><path d="M160 103 178 143 191 131 190 168 209 155 215 200 202 233 181 253 139 253 118 233 105 200 111 165 136 182 132 146Z" fill="#e8b85f" /><path d="M164 171 177 202 174 224 160 239 146 224 143 202Z" fill="#ffe6a0" /><rect x="121" y="234" width="78" height="14" fill="#604e42" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#d9cba0" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#d9cba0" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#d9cba0" />
+    <rect x="130" y="320" width="60" height="2" fill="#d9cba0" opacity=".7"/>
+  </svg>

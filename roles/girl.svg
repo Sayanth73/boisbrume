@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Petite Fille" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#94709d" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#e8c19e" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#e8c19e" opacity=".12"/>
+    <path d="M74 143.7 74.9 146.1 77.3 147 74.9 147.9 74 150.3 73.1 147.9 70.7 147 73.1 146.1Z" fill="#fce7bc" /><rect x="276" y="131" width="2" height="2" fill="#e9e1d5" /><rect x="273" y="78" width="2" height="2" fill="#e9e1d5" /><rect x="65" y="72" width="2" height="2" fill="#e9e1d5" /><rect x="178" y="155" width="2" height="2" fill="#e9e1d5" /><path d="M86 82.7 86.9 85.1 89.3 86 86.9 86.9 86 89.3 85.1 86.9 82.7 86 85.1 85.1Z" fill="#fce7bc" /><rect x="52" y="138" width="2" height="2" fill="#e9e1d5" /><rect x="76" y="119" width="2" height="2" fill="#e9e1d5" /><rect x="158" y="130" width="2" height="2" fill="#e9e1d5" /><rect x="35" y="90" width="2" height="2" fill="#e9e1d5" /><path d="M233 87.7 233.9 90.1 236.3 91 233.9 91.9 233 94.3 232.1 91.9 229.7 91 232.1 90.1Z" fill="#fce7bc" /><rect x="226" y="112" width="2" height="2" fill="#e9e1d5" /><rect x="277" y="143" width="2" height="2" fill="#e9e1d5" /><rect x="123" y="156" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M160 104 204 130 225 191 211 258 109 258 95 191 116 130Z" fill="#97678d" /><path d="M159 148 190 168 185 209 160 230 135 209 130 168Z" fill="#d9a98b" /><path d="M131 167 160 142 189 167 177 174 160 159 143 174Z" fill="#3b3037" /><path d="M192 244 218 137" fill="none" stroke="#e8d7ad" stroke-width="5" stroke-linecap="square" stroke-linejoin="bevel"/><circle cx="218" cy="132" r="8" fill="#f8deb7" /><path d="M93 148.3 95.1 153.9 100.7 156 95.1 158.1 93 163.7 90.9 158.1 85.3 156 90.9 153.9Z" fill="#ffe4b8" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#e8c19e" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#e8c19e" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#e8c19e" />
+    <rect x="130" y="320" width="60" height="2" fill="#e8c19e" opacity=".7"/>
+  </svg>

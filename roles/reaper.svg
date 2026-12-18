@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Faucheur" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#555268" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#aeb3c7" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#aeb3c7" opacity=".12"/>
+    <path d="M99 104.7 99.9 107.1 102.3 108 99.9 108.9 99 111.3 98.1 108.9 95.7 108 98.1 107.1Z" fill="#fce7bc" /><rect x="38" y="112" width="2" height="2" fill="#e9e1d5" /><rect x="35" y="134" width="2" height="2" fill="#e9e1d5" /><rect x="90" y="35" width="2" height="2" fill="#e9e1d5" /><rect x="203" y="137" width="2" height="2" fill="#e9e1d5" /><path d="M111 73.7 111.9 76.1 114.3 77 111.9 77.9 111 80.3 110.1 77.9 107.7 77 110.1 76.1Z" fill="#fce7bc" /><rect x="77" y="68" width="2" height="2" fill="#e9e1d5" /><rect x="101" y="84" width="2" height="2" fill="#e9e1d5" /><rect x="183" y="112" width="2" height="2" fill="#e9e1d5" /><rect x="60" y="81" width="2" height="2" fill="#e9e1d5" /><path d="M258 82.7 258.9 85.1 261.3 86 258.9 86.9 258 89.3 257.1 86.9 254.7 86 257.1 85.1Z" fill="#fce7bc" /><rect x="251" y="109" width="2" height="2" fill="#e9e1d5" /><rect x="39" y="76" width="2" height="2" fill="#e9e1d5" /><rect x="148" y="117" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M115 241 125 169 145 130 174 130 195 169 205 241Z" fill="#393d50" /><path d="M136 158 160 142 184 158 173 192 147 192Z" fill="#c5c2bb" /><path d="M207 256 137 126" fill="none" stroke="#bfb8a4" stroke-width="8" stroke-linecap="square" stroke-linejoin="bevel"/><path d="M137 126 204 122 244 149 218 130 172 132Z" fill="#e3dfd2" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#aeb3c7" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#aeb3c7" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#aeb3c7" />
+    <rect x="130" y="320" width="60" height="2" fill="#aeb3c7" opacity=".7"/>
+  </svg>

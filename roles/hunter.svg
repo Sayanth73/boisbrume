@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Chasseur" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#8d5c4b" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#dfba8c" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#dfba8c" opacity=".12"/>
+    <path d="M122 76.7 122.9 79.1 125.3 80 122.9 80.9 122 83.3 121.1 80.9 118.7 80 121.1 79.1Z" fill="#fce7bc" /><rect x="61" y="163" width="2" height="2" fill="#e9e1d5" /><rect x="58" y="94" width="2" height="2" fill="#e9e1d5" /><rect x="113" y="146" width="2" height="2" fill="#e9e1d5" /><rect x="226" y="127" width="2" height="2" fill="#e9e1d5" /><path d="M134 134.7 134.9 137.1 137.3 138 134.9 138.9 134 141.3 133.1 138.9 130.7 138 133.1 137.1Z" fill="#fce7bc" /><rect x="100" y="164" width="2" height="2" fill="#e9e1d5" /><rect x="124" y="66" width="2" height="2" fill="#e9e1d5" /><rect x="206" y="38" width="2" height="2" fill="#e9e1d5" /><rect x="83" y="44" width="2" height="2" fill="#e9e1d5" /><path d="M281 64.7 281.9 67.1 284.3 68 281.9 68.9 281 71.3 280.1 68.9 277.7 68 280.1 67.1Z" fill="#fce7bc" /><rect x="274" y="35" width="2" height="2" fill="#e9e1d5" /><rect x="62" y="39" width="2" height="2" fill="#e9e1d5" /><rect x="171" y="89" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M89 218 211 133" fill="none" stroke="#ad8656" stroke-width="10" stroke-linecap="square" stroke-linejoin="bevel"/><path d="M102 133 202 218" fill="none" stroke="#d8c398" stroke-width="8" stroke-linecap="square" stroke-linejoin="bevel"/><path d="M83 132 215 220" fill="none" stroke="#f8eed6" stroke-width="3" stroke-linecap="square" stroke-linejoin="bevel"/><path d="M211 219 185 211 203 192Z" fill="#e9c982" /><rect x="132" y="224" width="58" height="12" fill="#5a4037" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#dfba8c" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#dfba8c" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#dfba8c" />
+    <rect x="130" y="320" width="60" height="2" fill="#dfba8c" opacity=".7"/>
+  </svg>

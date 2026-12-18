@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boisbrume — Le Loup-Garou entre amis</title>
+<meta name="description" content="De 4 à 20 autour du feu. Découvre les 29 rôles de Boisbrume, regarde une partie et télécharge la version de test sur invitation.">
+<meta name="theme-color" content="#08151c"><meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Boisbrume — Qui ment autour du feu ?"><meta property="og:image" content="https://sayanth73.github.io/boisbrume/assets/feu.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/wolf.svg"><link rel="preload" as="font" type="font/woff2" href="assets/jersey.woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script defer src="roles.js"></script><script defer src="village.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="get" viewBox="0 0 24 24"><path d="M10 2h4v10h3v-2h3v3h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-3h3v2h3zM2 17h3v3h14v-3h3v6H2z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 2h3v2h3v2h3v2h3v2h3v4h-3v2h-3v2h-3v2H8v2H5z"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 4V2h11v2h2v8h-2v2h-4v-3h3V5h-7v3h-3zM2 11h2V9h4v3H5v7h7v-3h3v4h-2v2H3v-2H1v-9zM7 14h2v-2h2v-2h2V8h4v3h-2v2h-2v2h-2v2H7z"/></symbol>
+<symbol id="key" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2h8v2h2v8h-2v2h-8v2h-2v2H8v4H2v-6h2v-2h2v-2h2v-2h2V4h2zm2 3v4h4V5z"/></symbol>
+</svg>
+<main>
+<section id="accueil" class="hero">
+<div class="land" aria-hidden="true"><img class="active" src="assets/feu.jpg" alt="" fetchpriority="high"><img src="assets/lune.jpg" alt=""><img src="assets/pierre.jpg" alt=""></div>
+<div id="sparks" aria-hidden="true"></div>
+<header><a class="brand" href="#accueil"><img src="assets/wolf.svg" alt="" width="52" height="44">Boisbrume</a>
+<nav><a href="#roles">Les rôles</a><a href="#patch">Nouveautés</a><a href="#aide">Aide</a></nav>
+<button class="share" type="button"><svg><use href="#link"/></svg><span>Partager</span></button></header>
+<div class="intro">
+<h1>Boisbrume</h1>
+<p>Un village, 29 rôles et des amis qui mentent très bien.</p>
+<div class="choices"><button class="btn gold" id="primary" type="button"><svg><use href="#get"/></svg><span>Télécharger</span></button>
+<button class="btn sea" id="secondary" type="button"><svg><use href="#play"/></svg><span>Voir la partie</span></button></div>
+<p id="support">Version de test sur invitation</p>
+</div>
+<div class="bottom"><a href="#roles" class="explore"><svg viewBox="0 0 24 24"><path d="M2 6h4v3h4v3h4V9h4V6h4v5h-4v3h-4v3h-4v-3H6v-3H2z"/></svg>Découvrir le jeu</a>
+<div class="scenes" role="group" aria-label="Vues du village"><button aria-label="Autour du feu" aria-pressed="true"><img alt="" src="assets/feu.jpg"></button><button aria-label="Le moulin au clair de lune" aria-pressed="false"><img alt="" src="assets/lune.jpg"></button><button aria-label="La Faucheuse" aria-pressed="false"><img alt="" src="assets/pierre.jpg"></button></div></div>
+</section>
+<section class="panel" id="roles">
+<div class="book"><h2>Les 29 rôles</h2><p>La nuit, chacun joue son rôle en secret. Au matin, vous avez une voix pour convaincre le village et un vote pour éliminer un suspect.</p>
+<label for="pick">Choisis une carte</label><select id="pick"></select><p class="power" aria-live="polite"></p></div>
+<div class="fan"><button type="button" aria-label="Rôle précédent"><img alt=""></button><img alt="" id="card"><button type="button" aria-label="Rôle suivant"><img alt=""></button></div>
+</section>
+<section class="panel" id="patch">
+<button class="preview" data-film="25" aria-label="Voir le tour du Chasseur"><img loading="lazy" src="assets/poster.jpg" alt=""><svg><use href="#play"/></svg></button>
+<div><h2>Le bluff du Chasseur</h2>
+<p>Le Chasseur a 15 secondes pour riposter. Son fusil suit son regard. Quand il le tourne vers toi, il te reste peut-être juste assez de temps pour le faire changer d’avis.</p>
+<p>Une fois éliminé, retrouve les autres fantômes et promène-toi entre les statues sans que les vivants te voient.</p>
+<button class="textBtn" data-film="25">Voir la visée à 0 min 25</button><button class="textBtn" data-film="44">Retrouver les fantômes à 0 min 44</button></div></section>
+<section id="aide"><h2>Avant de jouer</h2>
+<details><summary>Comment rejoindre mes amis ?</summary><p>Ouvre Steam, puis lance Boisbrume avec Jouer.command. Une personne crée le salon et invite les autres depuis le menu. Garde le jeu ouvert quand tu acceptes l’invitation. La version de test utilise l’identifiant 480 et peut apparaître sous le nom Spacewar.</p></details>
+<details><summary>Combien faut-il de joueurs ?</summary><p>Une partie réunit 4 à 20 joueurs. Si vous êtes moins de quatre, l’hôte peut compléter la table avec des personnages automatiques.</p></details>
+<details><summary>Quel ordinateur faut-il ?</summary><p>Pour cette version, il faut un Mac avec puce Apple, macOS 14 ou plus récent et Steam. La version Windows est en préparation. Tu peux regarder la partie sur téléphone.</p></details>
+<details><summary>Où trouver mon code ?</summary><p>Demande le code à la personne qui t’a invité. Il sert à télécharger le jeu. Pour rejoindre un salon, accepte ensuite l’invitation de l’hôte dans Steam.</p></details>
+<details><summary>Pourquoi macOS affiche-t-il un avertissement ?</summary><p>Cette version de développement n’est pas notariée par Apple. macOS peut bloquer son ouverture. Si tu as un doute sur le fichier, ne l’ouvre pas et contacte la personne qui t’a invité.</p></details>
+</section>
+</main>
+<footer><a class="brand" href="#accueil"><img src="assets/wolf.svg" alt="" width="48" height="40">Boisbrume</a><button class="textBtn" data-get>Télécharger le jeu</button></footer>
+<dialog id="watch" aria-label="Le bluff du Chasseur"><button class="close" aria-label="Fermer la vidéo">×</button>
+<video controls playsinline preload="none" poster="assets/poster.jpg" src="assets/partie.mp4"><track kind="subtitles" src="assets/fr.vtt" srclang="fr" label="Français"></video>
+<div class="times"><button data-film="0">Le village</button><button data-film="25">Le Chasseur</button><button data-film="44">Les fantômes</button><button data-film="85">La vue libre</button></div></dialog>
+<dialog id="download" aria-labelledby="dlTitle"><button class="close" aria-label="Fermer">×</button>
+<h2 id="dlTitle">Télécharger le jeu</h2>
+<div class="tabs"><button id="mac" aria-pressed="true">Mac</button><button id="pc" aria-pressed="false">Windows</button></div>
+<div id="apple"><p>Mac avec puce Apple, macOS 14 ou plus récent. Steam requis pour les invitations.</p>
+<form method="post" action="https://boisbrume-acces.sayanth73.chatgpt.site/mac" autocomplete="off">
+<label for="code">Code d’invitation</label>
+<input type="password" name="code" id="code" required maxlength="40" placeholder="Entre ton code" autocomplete="off" spellcheck="false">
+<button type="submit" class="btn gold"><svg><use href="#key"/></svg><span>Télécharger le ZIP</span></button>
+<p class="status" role="status"></p></form>
+<small>Version de test V5 de 610 Mo, non notariée par Apple. Après extraction, conserve Jouer.command à côté de Boisbrume.app.</small></div>
+<div id="win" hidden><p>La version Windows n’est pas encore disponible. En attendant, découvre la partie complète en vidéo.</p><button class="btn gold" data-film="0"><svg><use href="#play"/></svg>Voir la partie</button></div></dialog>
+<dialog id="copy"><button class="close" aria-label="Fermer">×</button><label for="address">Lien à partager</label><input id="address" readonly></dialog>
+</body></html>

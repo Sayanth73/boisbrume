@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Chasseur de Vampires" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#715b5c" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#d7c09a" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#d7c09a" opacity=".12"/>
+    <path d="M199 53.7 199.9 56.1 202.3 57 199.9 57.9 199 60.3 198.1 57.9 195.7 57 198.1 56.1Z" fill="#fce7bc" /><rect x="138" y="86" width="2" height="2" fill="#e9e1d5" /><rect x="135" y="56" width="2" height="2" fill="#e9e1d5" /><rect x="190" y="127" width="2" height="2" fill="#e9e1d5" /><rect x="40" y="52" width="2" height="2" fill="#e9e1d5" /><path d="M211 31.7 211.9 34.1 214.3 35 211.9 35.9 211 38.3 210.1 35.9 207.7 35 210.1 34.1Z" fill="#fce7bc" /><rect x="177" y="47" width="2" height="2" fill="#e9e1d5" /><rect x="201" y="139" width="2" height="2" fill="#e9e1d5" /><rect x="283" y="74" width="2" height="2" fill="#e9e1d5" /><rect x="160" y="128" width="2" height="2" fill="#e9e1d5" /><path d="M95 40.7 95.9 43.1 98.3 44 95.9 44.9 95 47.3 94.1 44.9 91.7 44 94.1 43.1Z" fill="#fce7bc" /><rect x="88" y="88" width="2" height="2" fill="#e9e1d5" /><rect x="139" y="131" width="2" height="2" fill="#e9e1d5" /><rect x="248" y="66" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M90 245 223 132" fill="none" stroke="#c19c77" stroke-width="16" stroke-linecap="square" stroke-linejoin="bevel"/><path d="M222 130 249 116 235 145Z" fill="#efe1ba" /><path d="M160 107 218 128 211 204 190 238 160 259 130 238 109 204 102 128Z" fill="#6d8591" /><path d="M160 125 199 140 194 198 178 224 160 237Z" fill="#ffffff30" /><path d="M146 148H158V174H180V185H158V218H146V185H124V174H146Z" fill="#e3c085" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#d7c09a" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#d7c09a" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#d7c09a" />
+    <rect x="130" y="320" width="60" height="2" fill="#d7c09a" opacity=".7"/>
+  </svg>

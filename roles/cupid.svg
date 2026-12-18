@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Cupidon" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#aa6688" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#f3acb7" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#f3acb7" opacity=".12"/>
+    <path d="M154 155.7 154.9 158.1 157.3 159 154.9 159.9 154 162.3 153.1 159.9 150.7 159 153.1 158.1Z" fill="#fce7bc" /><rect x="93" y="72" width="2" height="2" fill="#e9e1d5" /><rect x="90" y="114" width="2" height="2" fill="#e9e1d5" /><rect x="145" y="90" width="2" height="2" fill="#e9e1d5" /><rect x="258" y="99" width="2" height="2" fill="#e9e1d5" /><path d="M166 54.7 166.9 57.1 169.3 58 166.9 58.9 166 61.3 165.1 58.9 162.7 58 165.1 57.1Z" fill="#fce7bc" /><rect x="132" y="58" width="2" height="2" fill="#e9e1d5" /><rect x="156" y="79" width="2" height="2" fill="#e9e1d5" /><rect x="238" y="44" width="2" height="2" fill="#e9e1d5" /><rect x="115" y="47" width="2" height="2" fill="#e9e1d5" /><path d="M50 131.7 50.9 134.1 53.3 135 50.9 135.9 50 138.3 49.1 135.9 46.7 135 49.1 134.1Z" fill="#fce7bc" /><rect x="43" y="134" width="2" height="2" fill="#e9e1d5" /><rect x="94" y="154" width="2" height="2" fill="#e9e1d5" /><rect x="203" y="37" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M160 257 105 207 94 192 94 171 105 157 124 157 160 183 196 157 215 157 226 171 226 192 215 207Z" fill="#df6683" /><path d="M81 254 239 148" fill="none" stroke="#ffecb0" stroke-width="7" stroke-linecap="square" stroke-linejoin="bevel"/><path d="M229 139 249 137 243 157 228 154Z" fill="#ffecb0" /><path d="M90 248 69 244 77 268Z" fill="#ffecb0" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#f3acb7" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#f3acb7" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#f3acb7" />
+    <rect x="130" y="320" width="60" height="2" fill="#f3acb7" opacity=".7"/>
+  </svg>

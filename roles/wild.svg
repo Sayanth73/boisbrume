@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Enfant Sauvage" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#639273" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#dfba91" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#dfba91" opacity=".12"/>
+    <path d="M243 158.7 243.9 161.1 246.3 162 243.9 162.9 243 165.3 242.1 162.9 239.7 162 242.1 161.1Z" fill="#fce7bc" /><rect x="182" y="73" width="2" height="2" fill="#e9e1d5" /><rect x="179" y="115" width="2" height="2" fill="#e9e1d5" /><rect x="234" y="156" width="2" height="2" fill="#e9e1d5" /><rect x="84" y="66" width="2" height="2" fill="#e9e1d5" /><path d="M255 38.7 255.9 41.1 258.3 42 255.9 42.9 255 45.3 254.1 42.9 251.7 42 254.1 41.1Z" fill="#fce7bc" /><rect x="221" y="116" width="2" height="2" fill="#e9e1d5" /><rect x="245" y="42" width="2" height="2" fill="#e9e1d5" /><rect x="64" y="157" width="2" height="2" fill="#e9e1d5" /><rect x="204" y="104" width="2" height="2" fill="#e9e1d5" /><path d="M139 159.7 139.9 162.1 142.3 163 139.9 163.9 139 166.3 138.1 163.9 135.7 163 138.1 162.1Z" fill="#fce7bc" /><rect x="132" y="82" width="2" height="2" fill="#e9e1d5" /><rect x="183" y="128" width="2" height="2" fill="#e9e1d5" /><rect x="29" y="40" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M161 243V160 M160 203 119 172 M161 190 204 157" fill="none" stroke="#507c67" stroke-width="10" stroke-linecap="square" stroke-linejoin="bevel"/><path d="M111 158 121 131 145 130 151 106 173 106 188 132 214 139 224 162 212 187 191 187 183 202 133 200 116 189Z" fill="#507c67" /><path d="M140 194 180 194 196 250 124 250Z" fill="#d2b180" /><circle cx="160" cy="177" r="17" fill="#e3b293" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#dfba91" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#dfba91" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#dfba91" />
+    <rect x="130" y="320" width="60" height="2" fill="#dfba91" opacity=".7"/>
+  </svg>

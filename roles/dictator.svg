@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Dictateur" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#82666c" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#e4c07d" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#e4c07d" opacity=".12"/>
+    <path d="M67 -15.3 67.9 -12.9 70.3 -12 67.9 -11.1 67 -8.7 66.1 -11.1 63.7 -12 66.1 -12.9Z" fill="#fce7bc" /><rect x="269" y="-14" width="2" height="2" fill="#e9e1d5" /><rect x="266" y="-60" width="2" height="2" fill="#e9e1d5" /><rect x="58" y="3" width="2" height="2" fill="#e9e1d5" /><rect x="171" y="-76" width="2" height="2" fill="#e9e1d5" /><path d="M79 -32.3 79.9 -29.9 82.3 -29 79.9 -28.1 79 -25.7 78.1 -28.1 75.7 -29 78.1 -29.9Z" fill="#fce7bc" /><rect x="45" y="15" width="2" height="2" fill="#e9e1d5" /><rect x="69" y="-8" width="2" height="2" fill="#e9e1d5" /><rect x="151" y="1" width="2" height="2" fill="#e9e1d5" /><rect x="28" y="-40" width="2" height="2" fill="#e9e1d5" /><path d="M226 -43.3 226.9 -40.9 229.3 -40 226.9 -39.1 226 -36.7 225.1 -39.1 222.7 -40 225.1 -40.9Z" fill="#fce7bc" /><rect x="219" y="-85" width="2" height="2" fill="#e9e1d5" /><rect x="270" y="-21" width="2" height="2" fill="#e9e1d5" /><rect x="116" y="-3" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M94 182 104 235H216L226 182 196 196 185 146 160 182 135 146 124 196Z" fill="#e5bd67" /><rect x="101" y="237" width="118" height="15" fill="#f3d990" /><circle cx="160" cy="212" r="9" fill="#b85c57" /><path d="M185 128.2 187.4 134.6 193.8 137 187.4 139.4 185 145.8 182.6 139.4 176.2 137 182.6 134.6Z" fill="#ffe4a3" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#e4c07d" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#e4c07d" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#e4c07d" />
+    <rect x="130" y="320" width="60" height="2" fill="#e4c07d" opacity=".7"/>
+  </svg>

@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Chaperon Rouge" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#a85052" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#ee9e88" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#ee9e88" opacity=".12"/>
+    <path d="M202 55.7 202.9 58.1 205.3 59 202.9 59.9 202 62.3 201.1 59.9 198.7 59 201.1 58.1Z" fill="#fce7bc" /><rect x="141" y="153" width="2" height="2" fill="#e9e1d5" /><rect x="138" y="89" width="2" height="2" fill="#e9e1d5" /><rect x="193" y="143" width="2" height="2" fill="#e9e1d5" /><rect x="43" y="125" width="2" height="2" fill="#e9e1d5" /><path d="M214 133.7 214.9 136.1 217.3 137 214.9 137.9 214 140.3 213.1 137.9 210.7 137 213.1 136.1Z" fill="#fce7bc" /><rect x="180" y="163" width="2" height="2" fill="#e9e1d5" /><rect x="204" y="66" width="2" height="2" fill="#e9e1d5" /><rect x="286" y="103" width="2" height="2" fill="#e9e1d5" /><rect x="163" y="142" width="2" height="2" fill="#e9e1d5" /><path d="M98 113.7 98.9 116.1 101.3 117 98.9 117.9 98 120.3 97.1 117.9 94.7 117 97.1 116.1Z" fill="#fce7bc" /><rect x="91" y="59" width="2" height="2" fill="#e9e1d5" /><rect x="142" y="51" width="2" height="2" fill="#e9e1d5" /><rect x="251" y="68" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <path d="M160 104 204 130 225 191 211 258 109 258 95 191 116 130Z" fill="#b4424d" /><path d="M159 148 190 168 185 209 160 230 135 209 130 168Z" fill="#d9a98b" /><path d="M131 167 160 142 189 167 177 174 160 159 143 174Z" fill="#3b3037" /><rect x="105" y="234" width="110" height="22" fill="#8d333b" /><path d="M219 112.65 221.55 119.45 228.35 122 221.55 124.55 219 131.35 216.45 124.55 209.65 122 216.45 119.45Z" fill="#ffe3a9" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#ee9e88" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#ee9e88" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#ee9e88" />
+    <rect x="130" y="320" width="60" height="2" fill="#ee9e88" opacity=".7"/>
+  </svg>

@@ -1,0 +1,13 @@
+<svg class="bb-card-art" viewBox="0 0 320 390" role="img" aria-label="Illustration de Montreur d’ours" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0" y="0" width="320" height="390" fill="#111e2b" /><rect x="11" y="11" width="298" height="368" fill="#8e674b" opacity=".42"/>
+    <circle cx="161" cy="129" r="78" fill="#dfbd87" opacity=".13"/><circle cx="160" cy="137" r="61" fill="#dfbd87" opacity=".12"/>
+    <path d="M83 93.7 83.9 96.1 86.3 97 83.9 97.9 83 100.3 82.1 97.9 79.7 97 82.1 96.1Z" fill="#fce7bc" /><rect x="285" y="106" width="2" height="2" fill="#e9e1d5" /><rect x="282" y="131" width="2" height="2" fill="#e9e1d5" /><rect x="74" y="164" width="2" height="2" fill="#e9e1d5" /><rect x="187" y="136" width="2" height="2" fill="#e9e1d5" /><path d="M95 138.7 95.9 141.1 98.3 142 95.9 142.9 95 145.3 94.1 142.9 91.7 142 94.1 141.1Z" fill="#fce7bc" /><rect x="61" y="100" width="2" height="2" fill="#e9e1d5" /><rect x="85" y="100" width="2" height="2" fill="#e9e1d5" /><rect x="167" y="55" width="2" height="2" fill="#e9e1d5" /><rect x="44" y="53" width="2" height="2" fill="#e9e1d5" /><path d="M242 68.7 242.9 71.1 245.3 72 242.9 72.9 242 75.3 241.1 72.9 238.7 72 241.1 71.1Z" fill="#fce7bc" /><rect x="235" y="37" width="2" height="2" fill="#e9e1d5" /><rect x="286" y="105" width="2" height="2" fill="#e9e1d5" /><rect x="132" y="106" width="2" height="2" fill="#e9e1d5" />
+    <path d="M12 301 46 278 70 288 93 268 121 279 152 262 183 279 221 264 258 287 309 267V380H12Z" fill="#172634" />
+    <path d="M12 334 52 311 78 328 116 304 159 322 203 302 245 330 309 300V380H12Z" fill="#11232c" />
+    <circle cx="116" cy="158" r="19" fill="#6f4b3c" /><circle cx="204" cy="158" r="19" fill="#6f4b3c" /><path d="M116 146 204 146 224 187 205 231 160 250 115 231 96 187Z" fill="#8e654e" /><circle cx="139" cy="190" r="7" fill="#e9cfa5" /><circle cx="181" cy="190" r="7" fill="#e9cfa5" /><path d="M145 214 175 214 160 232Z" fill="#2f3035" />
+    <rect x="10" y="10" width="300" height="370" fill="none" stroke="#dfbd87" stroke-width="3" opacity=".8"/>
+    <rect x="20" y="20" width="280" height="350" fill="none" stroke="#f4ddad" stroke-width="1" opacity=".48"/>
+    <path d="M26 42 26 26 42 26 M278 26 294 26 294 42 M26 347 26 363 42 363 M278 363 294 363 294 347" fill="none" stroke="#dfbd87" stroke-width="4" stroke-linecap="square" stroke-linejoin="bevel"/>
+    <path d="M160 25.4 161.8 30.2 166.6 32 161.8 33.8 160 38.6 158.2 33.8 153.4 32 158.2 30.2Z" fill="#dfbd87" />
+    <rect x="130" y="320" width="60" height="2" fill="#dfbd87" opacity=".7"/>
+  </svg>
