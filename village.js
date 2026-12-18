@@ -97,7 +97,7 @@ if (phone) {
 } else {
   if(applePC) $('#primary span').textContent = 'Télécharger sur Mac';
   if(windowsPC) $('#primary span').textContent = 'Kit Windows';
-  $('#support').textContent = windowsPC ? 'Sources à compiler · 78 Mo · Accès privé' : 'Mac avec puce Apple · 610 Mo · Sur invitation';
+  $('#support').textContent = windowsPC ? 'Kit pour créer le .exe · 78 Mo · Accès privé' : 'Mac avec puce Apple · 610 Mo · Sur invitation';
   primary.onclick = ()=>chooseDownload();
   secondary.onclick = ()=>playFilm();
 }
