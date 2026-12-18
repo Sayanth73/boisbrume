@@ -74,9 +74,9 @@ function switchOS(pc) {
   $('#pc').setAttribute('aria-pressed',pc);
   $('#apple').hidden = $('#macHelp').hidden = pc;
   $('#win').hidden = $('#pcHelp').hidden = !pc;
-  $('#dlTitle').textContent = pc ? 'Kit Windows' : 'Télécharger le jeu';
-  $('label[for="code"]').textContent = pc ? 'Code privé de compilation' : 'Code d’invitation';
-  $('form button span').textContent = pc ? 'Télécharger le kit · 78 Mo' : 'Télécharger le ZIP';
+  $('#dlTitle').textContent = pc ? 'Boisbrume sur Windows' : 'Télécharger le jeu';
+  $('label[for="code"]').textContent = pc ? 'Code d’invitation Windows' : 'Code d’invitation';
+  $('form button span').textContent = pc ? 'Télécharger le ZIP · 424 Mo' : 'Télécharger le ZIP';
   form.action = new URL(pc ? '/kit-windows' : '/mac',form.action).href;
   form.dataset.check = pc ? '/verifier-kit' : '/verifier';
 }
@@ -93,20 +93,20 @@ if (phone) {
   secondary.innerHTML = '<svg><use href="#get"/></svg><span>Versions</span>';
   primary.onclick = ()=>playFilm();
   secondary.onclick = ()=>chooseDownload(false);
-  $('#support').textContent = 'Jeu Mac et kit Windows · Sur invitation';
+  $('#support').textContent = 'Jeu Mac et Windows · Sur invitation';
 } else {
   if(applePC) $('#primary span').textContent = 'Télécharger sur Mac';
-  if(windowsPC) $('#primary span').textContent = 'Kit Windows';
-  $('#support').textContent = windowsPC ? 'Kit pour créer le .exe · 78 Mo · Accès privé' : 'Mac Apple Silicon · V5 Retina · 610 Mo · Sur invitation';
+  if(windowsPC) $('#primary span').textContent = 'Télécharger sur Windows';
+  $('#support').textContent = windowsPC ? 'Windows 64 bits · V5 Vidéo · 424 Mo · Sur invitation' : 'Mac Apple Silicon · V5 Retina · 610 Mo · Sur invitation';
   primary.onclick = ()=>chooseDownload();
   secondary.onclick = ()=>playFilm();
 }
 downloadBox.onclose = () => {
   resetCode();
-  if(location.hash==='#kit-windows')history.replaceState(null,'',location.pathname+location.search);
+  if(['#kit-windows','#windows'].includes(location.hash))history.replaceState(null,'',location.pathname+location.search);
 };
 function openKit() {
-  if(location.hash==='#kit-windows')chooseDownload(true);
+  if(['#kit-windows','#windows'].includes(location.hash))chooseDownload(true);
 }
 addEventListener('hashchange',openKit);
 openKit();
