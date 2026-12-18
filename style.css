@@ -135,3 +135,5 @@ video{width:100%;max-height:calc(94dvh - 132px);display:block;background:#000;as
 }
 @media(max-width:390px){.btn{font-size:21px;padding-inline:10px}.choices{gap:5px}.btn svg{width:16px}.intro p{font-size:16px}.share{gap:5px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}#sparks{display:none}}
+
+dialog [hidden]{display:none}

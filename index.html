@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#08151c"><meta name="referrer" content="no-referrer">
 <meta property="og:title" content="Boisbrume — Qui ment autour du feu ?"><meta property="og:image" content="https://sayanth73.github.io/boisbrume/assets/feu.jpg">
 <link rel="icon" type="image/svg+xml" href="assets/wolf.svg"><link rel="preload" as="font" type="font/woff2" href="assets/jersey.woff2" crossorigin>
-<link rel="stylesheet" href="style.css"><script defer src="roles.js"></script><script defer src="village.js"></script>
+<link rel="stylesheet" href="style.css?kit=1"><script defer src="roles.js"></script><script defer src="village.js?kit=1"></script>
 </head>
 <body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -47,25 +47,27 @@
 <section id="aide"><h2>Avant de jouer</h2>
 <details><summary>Comment rejoindre mes amis ?</summary><p>Ouvre Steam, puis lance Boisbrume avec Jouer.command. Une personne crée le salon et invite les autres depuis le menu. Garde le jeu ouvert quand tu acceptes l’invitation. La version de test utilise l’identifiant 480 et peut apparaître sous le nom Spacewar.</p></details>
 <details><summary>Combien faut-il de joueurs ?</summary><p>Une partie réunit 4 à 20 joueurs. Si vous êtes moins de quatre, l’hôte peut compléter la table avec des personnages automatiques.</p></details>
-<details><summary>Quel ordinateur faut-il ?</summary><p>Pour cette version, il faut un Mac avec puce Apple, macOS 14 ou plus récent et Steam. La version Windows est en préparation. Tu peux regarder la partie sur téléphone.</p></details>
+<details><summary>Quel ordinateur faut-il ?</summary><p>Pour cette version, il faut un Mac avec puce Apple, macOS 14 ou plus récent et Steam. Sur Windows, le kit privé permet de compiler le jeu avec Unreal Engine 5.9 et Visual Studio. Tu peux regarder la partie sur téléphone.</p></details>
 <details><summary>Où trouver mon code ?</summary><p>Demande le code à la personne qui t’a invité. Il sert à télécharger le jeu. Pour rejoindre un salon, accepte ensuite l’invitation de l’hôte dans Steam.</p></details>
 <details><summary>Pourquoi macOS affiche-t-il un avertissement ?</summary><p>Cette version de développement n’est pas notariée par Apple. macOS peut bloquer son ouverture. Si tu as un doute sur le fichier, ne l’ouvre pas et contacte la personne qui t’a invité.</p></details>
 </section>
 </main>
-<footer><a class="brand" href="#accueil"><img src="assets/wolf.svg" alt="" width="48" height="40">Boisbrume</a><button class="textBtn" data-get>Télécharger le jeu</button></footer>
+<footer><a class="brand" href="#accueil"><img src="assets/wolf.svg" alt="" width="48" height="40">Boisbrume</a><button class="textBtn" data-get>Téléchargements</button></footer>
 <dialog id="watch" aria-label="Le bluff du Chasseur"><button class="close" aria-label="Fermer la vidéo">×</button>
 <video controls playsinline preload="none" poster="assets/poster.jpg" src="assets/partie.mp4"><track kind="subtitles" src="assets/fr.vtt" srclang="fr" label="Français"></video>
 <div class="times"><button data-film="0">Le village</button><button data-film="25">Le Chasseur</button><button data-film="44">Les fantômes</button><button data-film="85">La vue libre</button></div></dialog>
 <dialog id="download" aria-labelledby="dlTitle"><button class="close" aria-label="Fermer">×</button>
 <h2 id="dlTitle">Télécharger le jeu</h2>
 <div class="tabs"><button id="mac" aria-pressed="true">Mac</button><button id="pc" aria-pressed="false">Windows</button></div>
-<div id="apple"><p>Mac avec puce Apple, macOS 14 ou plus récent. Steam requis pour les invitations.</p>
+<div id="apple"><p>Mac avec puce Apple, macOS 14 ou plus récent. Steam requis pour les invitations.</p></div>
+<div id="win" hidden><p>Le kit privé contient les sources de Boisbrume V5 « Débats » pour créer le jeu sur un PC Windows 64 bits. Prévois Unreal Engine 5.9 et Visual Studio avec le développement de jeux en C++.</p></div>
 <form method="post" action="https://boisbrume-acces.sayanth73.chatgpt.site/mac" autocomplete="off">
 <label for="code">Code d’invitation</label>
 <input type="password" name="code" id="code" required maxlength="40" placeholder="Entre ton code" autocomplete="off" spellcheck="false">
 <button type="submit" class="btn gold"><svg><use href="#key"/></svg><span>Télécharger le ZIP</span></button>
 <p class="status" role="status"></p></form>
-<small>Version de test V5 de 610 Mo, non notariée par Apple. Après extraction, conserve Jouer.command à côté de Boisbrume.app.</small></div>
-<div id="win" hidden><p>La version Windows n’est pas encore disponible. En attendant, découvre la partie complète en vidéo.</p><button class="btn gold" data-film="0"><svg><use href="#play"/></svg>Voir la partie</button></div></dialog>
+<small id="macHelp">Version de test V5 de 610 Mo, non notariée par Apple. Après extraction, conserve Jouer.command à côté de Boisbrume.app.</small>
+<small id="pcHelp" hidden>Extrais le ZIP dans C:\BB, puis lance Compiler.cmd. Garde le kit privé. Partage uniquement le ZIP du dossier A-partager.</small>
+</dialog>
 <dialog id="copy"><button class="close" aria-label="Fermer">×</button><label for="address">Lien à partager</label><input id="address" readonly></dialog>
 </body></html>

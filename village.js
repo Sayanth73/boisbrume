@@ -58,40 +58,58 @@ function playFilm(time=0) {
 watchBox.onclose = ()=>video.pause();
 all('[data-film]').forEach(b=>b.onclick=()=>playFilm(Number(b.dataset.film)));
 
+const form = $('form'), statusLine = $('.status'), submit = $('form button');
+let activeCheck;
+function resetCode() {
+  activeCheck?.abort();
+  activeCheck = null;
+  statusLine.textContent = '';
+  form.reset();
+  $('#code').readOnly = false;
+  submit.disabled = false;
+}
 function switchOS(pc) {
+  resetCode();
   $('#mac').setAttribute('aria-pressed',!pc);
   $('#pc').setAttribute('aria-pressed',pc);
-  $('#apple').hidden = pc;
-  $('#win').hidden = !pc;
+  $('#apple').hidden = $('#macHelp').hidden = pc;
+  $('#win').hidden = $('#pcHelp').hidden = !pc;
+  $('#dlTitle').textContent = pc ? 'Kit Windows' : 'Télécharger le jeu';
+  $('label[for="code"]').textContent = pc ? 'Code privé de compilation' : 'Code d’invitation';
+  $('form button span').textContent = pc ? 'Télécharger le kit · 78 Mo' : 'Télécharger le ZIP';
+  form.action = new URL(pc ? '/kit-windows' : '/mac',form.action).href;
+  form.dataset.check = pc ? '/verifier-kit' : '/verifier';
 }
-function chooseDownload() {
-  switchOS(windowsPC);
-  downloadBox.showModal();
-  if(!windowsPC && !phone) $('#code').focus();
+function chooseDownload(pc=windowsPC) {
+  switchOS(pc);
+  if(!downloadBox.open) downloadBox.showModal();
+  if(!phone) $('#code').focus();
 }
 $('#pc').onclick = ()=>switchOS(true);
 $('#mac').onclick = ()=>switchOS(false);
-$('[data-get]').onclick = chooseDownload;
-if (windowsPC || phone) {
+$('[data-get]').onclick = ()=>chooseDownload();
+if (phone) {
   primary.innerHTML = secondary.innerHTML;
   secondary.innerHTML = '<svg><use href="#get"/></svg><span>Versions</span>';
   primary.onclick = ()=>playFilm();
-  secondary.onclick = chooseDownload;
-  $('#support').textContent = phone ? 'Jeu sur Mac · Accès sur invitation' : 'Version Windows en préparation';
+  secondary.onclick = ()=>chooseDownload(false);
+  $('#support').textContent = 'Jeu Mac et kit Windows · Sur invitation';
 } else {
   if(applePC) $('#primary span').textContent = 'Télécharger sur Mac';
-  $('#support').textContent = 'Mac avec puce Apple · 610 Mo · Sur invitation';
-  primary.onclick = chooseDownload;
+  if(windowsPC) $('#primary span').textContent = 'Kit Windows';
+  $('#support').textContent = windowsPC ? 'Sources à compiler · 78 Mo · Accès privé' : 'Mac avec puce Apple · 610 Mo · Sur invitation';
+  primary.onclick = ()=>chooseDownload();
   secondary.onclick = ()=>playFilm();
 }
-
-const form = $('form'), statusLine = $('.status'), submit = $('form button');
-let activeCheck;
 downloadBox.onclose = () => {
-  activeCheck?.abort();
-  statusLine.textContent = '';
-  form.reset();
+  resetCode();
+  if(location.hash==='#kit-windows')history.replaceState(null,'',location.pathname+location.search);
 };
+function openKit() {
+  if(location.hash==='#kit-windows')chooseDownload(true);
+}
+addEventListener('hashchange',openKit);
+openKit();
 form.onsubmit = async event => {
   event.preventDefault();
   if(submit.disabled) return;
@@ -102,10 +120,11 @@ form.onsubmit = async event => {
   $('#code').readOnly = true;
   statusLine.textContent = 'Vérification du code…';
   try {
-    const check = await fetch(new URL('/verifier', form.action), {
+    const check = await fetch(new URL(form.dataset.check, form.action), {
       method:'POST', body:new URLSearchParams(new FormData(form)),
       credentials:'omit', cache:'no-store', signal:controller.signal
     });
+    if(activeCheck!==controller) return;
     if(check.status===403) {
       statusLine.textContent = 'Code incorrect. Vérifie le code reçu et réessaie.';
       $('#code').select();
@@ -118,12 +137,14 @@ form.onsubmit = async event => {
     form.reset();
     statusLine.textContent = 'Code accepté. Le téléchargement va démarrer.';
   } catch {
-    if(downloadBox.open) statusLine.textContent = 'Serveur indisponible. Réessaie dans un instant.';
+    if(activeCheck===controller && downloadBox.open) statusLine.textContent = 'Serveur indisponible. Réessaie dans un instant.';
   } finally {
     clearTimeout(timer);
-    $('#code').readOnly = false;
-    submit.disabled = false;
-    activeCheck = null;
+    if(activeCheck===controller){
+      $('#code').readOnly = false;
+      submit.disabled = false;
+      activeCheck = null;
+    }
   }
 };
 const shareUrl = 'https://sayanth73.github.io/boisbrume/';
