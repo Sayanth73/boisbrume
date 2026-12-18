@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#08151c"><meta name="referrer" content="no-referrer">
 <meta property="og:title" content="Boisbrume — Qui ment autour du feu ?"><meta property="og:image" content="https://sayanth73.github.io/boisbrume/assets/feu.jpg">
 <link rel="icon" type="image/svg+xml" href="assets/wolf.svg"><link rel="preload" as="font" type="font/woff2" href="assets/jersey.woff2" crossorigin>
-<link rel="stylesheet" href="style.css?kit=1"><script defer src="roles.js"></script><script defer src="village.js?video=5-win"></script>
+<link rel="stylesheet" href="style.css?kit=1"><script defer src="roles.js"></script><script defer src="village.js?video=5-rt"></script>
 </head>
 <body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -49,6 +49,7 @@
 <details><summary>Combien faut-il de joueurs ?</summary><p>Une partie réunit 4 à 20 joueurs. Si vous êtes moins de quatre, l’hôte peut compléter la table avec des personnages automatiques.</p></details>
 <details><summary>Quel ordinateur faut-il ?</summary><p>Tu peux jouer sur un PC Windows 64 bits ou sur un Mac avec puce Apple et macOS 14 ou plus récent. Pour jouer entre amis, connecte-toi à Steam. Tu peux regarder la partie sur téléphone.</p></details>
 <details><summary>Où trouver mon code ?</summary><p>Demande le code à la personne qui t’a invité. Les codes Windows et Mac sont différents. Pour rejoindre un salon, accepte ensuite l’invitation de l’hôte dans Steam.</p></details>
+<details><summary>Comment activer le ray tracing sur Windows ?</summary><p>Lance Jouer.cmd. Dans les réglages vidéo, choisis Cinématique, Cinéma natif ou Extrême, active le ray tracing et applique tes réglages. Il faut une carte et un pilote compatibles DirectX 12, Shader Model 6 et ray tracing. Pour les PC plus anciens, lance Jouer-Compatibilite.cmd et choisis Performance.</p></details>
 <details><summary>Pourquoi macOS affiche-t-il un avertissement ?</summary><p>Cette version de développement n’est pas notariée par Apple. macOS peut bloquer son ouverture. Si tu as un doute sur le fichier, ne l’ouvre pas et contacte la personne qui t’a invité.</p></details>
 </section>
 </main>
@@ -60,14 +61,14 @@
 <h2 id="dlTitle">Télécharger le jeu</h2>
 <div class="tabs"><button id="mac" aria-pressed="true">Mac</button><button id="pc" aria-pressed="false">Windows</button></div>
 <div id="apple"><p>Mac avec puce Apple, macOS 14 ou plus récent. Steam requis pour les invitations.</p></div>
-<div id="win" hidden><p>Jeu complet pour Windows 64 bits. Steam est requis pour les invitations. Aucune installation d’Unreal Engine nécessaire.</p></div>
+<div id="win" hidden><p>Windows 64 bits · V5 Vidéo RT. Le ray tracing est facultatif. Steam est requis pour les invitations.</p></div>
 <form method="post" action="https://boisbrume-acces.sayanth73.chatgpt.site/mac" autocomplete="off">
 <label for="code">Code d’invitation</label>
 <input type="password" name="code" id="code" required maxlength="40" placeholder="Entre ton code" autocomplete="off" spellcheck="false">
 <button type="submit" class="btn gold"><svg><use href="#key"/></svg><span>Télécharger le ZIP</span></button>
 <p class="status" role="status"></p></form>
 <small id="macHelp">V5 Retina · 610 Mo · Version de test non notariée par Apple. Après extraction, lance Jouer.command. Choisis ta résolution dans Réglages → Vidéo. La touche I affiche les FPS.</small>
-<small id="pcHelp" hidden>Extrais tout le ZIP, connecte-toi à Steam et ouvre Jouer.cmd dans le dossier Boisbrume. Steam peut afficher Spacewar.</small>
+<small id="pcHelp" hidden>Extrais le ZIP, ouvre Steam et lance Jouer.cmd. Si le jeu ne démarre pas, essaie Jouer-Compatibilite.cmd (DirectX 11, sans ray tracing).</small>
 </dialog>
 <dialog id="copy"><button class="close" aria-label="Fermer">×</button><label for="address">Lien à partager</label><input id="address" readonly></dialog>
 </body></html>

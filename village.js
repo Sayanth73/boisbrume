@@ -76,7 +76,7 @@ function switchOS(pc) {
   $('#win').hidden = $('#pcHelp').hidden = !pc;
   $('#dlTitle').textContent = pc ? 'Boisbrume sur Windows' : 'Télécharger le jeu';
   $('label[for="code"]').textContent = pc ? 'Code d’invitation Windows' : 'Code d’invitation';
-  $('form button span').textContent = pc ? 'Télécharger le ZIP · 424 Mo' : 'Télécharger le ZIP';
+  $('form button span').textContent = pc ? 'Télécharger le ZIP · 542 Mo' : 'Télécharger le ZIP';
   form.action = new URL(pc ? '/kit-windows' : '/mac',form.action).href;
   form.dataset.check = pc ? '/verifier-kit' : '/verifier';
 }
@@ -97,7 +97,7 @@ if (phone) {
 } else {
   if(applePC) $('#primary span').textContent = 'Télécharger sur Mac';
   if(windowsPC) $('#primary span').textContent = 'Télécharger sur Windows';
-  $('#support').textContent = windowsPC ? 'Windows 64 bits · V5 Vidéo · 424 Mo · Sur invitation' : 'Mac Apple Silicon · V5 Retina · 610 Mo · Sur invitation';
+  $('#support').textContent = windowsPC ? 'Windows 64 bits · V5 Vidéo RT · 542 Mo · Sur invitation' : 'Mac Apple Silicon · V5 Retina · 610 Mo · Sur invitation';
   primary.onclick = ()=>chooseDownload();
   secondary.onclick = ()=>playFilm();
 }
